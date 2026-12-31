@@ -1,10 +1,10 @@
 name: meu_laboratorio
 description: "Inventário de componentes, sensores, equipamentos e reagentes do laboratório."
 publish_to: 'none'
-version: 0.1.0+1
+version: 0.1.1+2
 
 environment:
-  sdk: ^3.13.0
+  sdk: ^3.14.4
 
 dependencies:
   archive: ^4.8.3
